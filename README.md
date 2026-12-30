@@ -7,7 +7,8 @@ Watch the full walkthrough on YouTube:
 https://youtu.be/1YeAoM6XPFg
 
 ## Workflow Overview
-1. **Multi-source Lead Capture:** Website Form, Webhook (`POST`), and Facebook Lead Ads (optional/ready to activate).
+1. **Multi-source Lead Capture:** Website Form, Webhook (`POST`), and Facebook Lead Ads (optional/ready to activate).   <img width="1482" height="861" alt="Workflow" src="https://github.com/user-attachments/assets/d9ea7995-1bef-40bb-b0f2-d02c8dac147e" />
+
 2. **Data Cleaning & Routing:** Normalizes incoming payloads and routes by flow (`lead`, `booking`, `followup`, `report`, `setup`, `error`).
 3. **AI Qualification:** Scores and categorizes leads into **Hot**, **Warm**, or **Cold** with validation rules.
 4. **HubSpot CRM Sync:** Upserts contacts directly into HubSpot via REST API (`batch/upsert`).
