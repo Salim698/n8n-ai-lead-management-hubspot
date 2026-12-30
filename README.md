@@ -3,8 +3,7 @@
 End-to-end **self-hosted n8n** automation workflow built for a residential HVAC service business (**BrightAir HVAC** — fictional demo data). It captures incoming leads, qualifies them with AI, syncs everything into **HubSpot CRM**, routes urgent requests, handles booking confirmation webhooks, sends automated follow-ups, and generates weekly reports with built-in error alerting.
 
 ## Live Demo
-Watch the full walkthrough on YouTube:
-https://youtu.be/1YeAoM6XPFg
+[![Watch the Live Demo](https://img.youtube.com/vi/1YeAoM6XPFg/maxresdefault.jpg)](https://youtu.be/1YeAoM6XPFg)
 
 ## Workflow Overview
 1. **Multi-source Lead Capture:** Website Form, Webhook (`POST`), and Facebook Lead Ads (optional/ready to activate).   <img width="1482" height="861" alt="Workflow" src="https://github.com/user-attachments/assets/d9ea7995-1bef-40bb-b0f2-d02c8dac147e" />
